@@ -1,16 +1,33 @@
-## Hi there 👋
+# Beyond Numbers, I Build Insights.
 
-<!--
-**Jagruthi-ui/Jagruthi-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi, I'm Jagruthi Nagla 👋
 
-Here are some ideas to get you started:
+### Data Analyst | Business Intelligence | Data Storytelling
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I believe great decisions start with great data.
+
+Welcome to my GitHub portfolio! Here, I showcase real-world analytics projects that transform raw data into actionable business insights. My work focuses on solving business challenges through SQL, Power BI, Python, and Excel by building interactive dashboards, automating reporting, and delivering data-driven solutions.
+
+## 🛠️ Core Skills
+- SQL
+- Power BI
+- Python
+- Excel
+- Tableau
+- Power Query
+- DAX
+
+## 📂 What You'll Find Here
+- 📊 Interactive Dashboards
+- 📈 Business Analytics Projects
+- 🗄️ SQL Case Studies
+- 🐍 Python Data Analysis
+- 📋 End-to-End Analytics Solutions
+
+> *"Turning data into decisions, one project at a time."*
+
+## 📫 Connect with Me
+
+📧 **Email:** jagruthinagla38@gmail.com
+
+💼 **LinkedIn:** www.linkedin.com/in/jagruthi-nagla
